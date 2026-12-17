@@ -53,7 +53,7 @@
 
 <header>
   <h1>Tableau Known Issues</h1>
-  <p>Source: help.salesforce.com/s/issues &nbsp;|&nbsp; Generated: 2026-12-16 16:54:19</p>
+  <p>Source: help.salesforce.com/s/issues &nbsp;|&nbsp; Generated: 2026-12-17 12:40:59</p>
 </header>
 
 <div class="controls">
@@ -89,7 +89,7 @@
     <input type="text" id="f-search" placeholder="e.g. upgrade, extract, login…">
   </div>
   <div class="stat">
-    Showing <strong id="visible-count">419</strong> of <strong>419</strong> issues
+    Showing <strong id="visible-count">422</strong> of <strong>422</strong> issues
   </div>
 </div>
 
@@ -111,6 +111,348 @@
 
         <tr
           data-product="Tableau Cloud"
+          data-status="Solution in Progress"
+          data-release="2026.3.x"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000GSgvxAAD&title=an-error-occurred-appears-when-opening-a-dashboard-in-tableau-cloud-configured-with-a-custom-domain" target="_blank" rel="noopener">"An error occurred" appears when opening a dashboard in Tableau Cloud configured with a custom domain.</a>
+            <div class="summary">In Tableau Cloud 2026.3, opening a view via a site&#39;s Custom Domain URL when the live connection is set to &quot;Prompt user&quot; for credentials displays &quot;An error occurred&quot; instead of the data source sign-in prompt.</div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.3.x</td>
+          <td class="release">—</td>
+          <td class="num">3</td>
+          <td class="date">2026-12-10</td>
+          <td class="date">2026-12-15</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Server"
+          data-status="Solution Scheduled"
+          data-release="2025.3"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02Ka00000mH1M2IAK&title=certified-data-source-labels-not-reflected-in-explore-page-certified-filter-on-tableau-server-until-search-re-index" target="_blank" rel="noopener">Certified Data Source Labels Not Reflected in Explore Page Certified Filter on Tableau Server Until Search Re-Index</a>
+            <div class="summary">On Tableau Server, data sources that have been marked as Certified in Tableau Catalog may not appear under the Certified filter on the Explore (Search &amp; Browse) page until a manual search re-index is performed.</div>
+          </td>
+          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
+          <td>Tableau Server</td>
+          <td class="release">2025.3</td>
+          <td class="release">—</td>
+          <td class="num">1</td>
+          <td class="date">2026-06-08</td>
+          <td class="date">2026-12-17</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Server"
+          data-status="Solution in Progress"
+          data-release="2026.2.3, 2026.2.4"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000FvolpAAB&title=massive-increase-in-appzookeeper-and-noninteractive-process-logging-after-upgrade-to-202623-or-newer-20262x-only" target="_blank" rel="noopener">Massive increase in appzookeeper and noninteractive process logging after upgrade to 2026.2.3 or newer (2026.2.x only)</a>
+            <div class="summary">After in-place upgrade to Tableau Server version 2026.2.3 or later (2026.2 only, 2026.3 so far appears not impacted), logging on the order of up to 10s of GB a day occurs in appzookeeper and noninteractive. The message &quot;SSLHandshakeException: (certificate_unknown) No name ma</div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Server</td>
+          <td class="release">2026.2.3, 2026.2.4</td>
+          <td class="release">—</td>
+          <td class="num">4</td>
+          <td class="date">2026-12-04</td>
+          <td class="date">2026-12-15</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Server"
+          data-status="Solution in Progress"
+          data-release=""
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000HGWwbAAH&title=in-tableau-server-lineage-page-for-a-large-virtual-connection-shows-showing-partial-results-request-size-limit-exceeded" target="_blank" rel="noopener">In Tableau server, Lineage page for a large virtual connection shows "Showing partial results. Request size limit exceeded."</a>
+            <div class="summary">The Lineage tab of a virtual connection with a very large number of columns may display only partial results.When a virtual connection has roughly 7,000 or more columns in total, opening its Lineage tab shows the message &quot;Showing partial results. Request size limit exceeded.</div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Server</td>
+          <td class="release">—</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-12-17</td>
+          <td class="date">2026-12-17</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Prep Builder"
+          data-status="In Review"
+          data-release="2026.3.1"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000FuEnfAAF&title=" target="_blank" rel="noopener">Source Row Number (SRN) Field Is Removed from Flows in Tableau Prep Builder 2026.3.1 and Later and Tableau Cloud</a>
+            <div class="summary">In Tableau Prep Builder 2026.3.1 and later, when an Excel file is used as the input, the Source Row Number (SRN) field enabled in an input step is automatically removed from all subsequent steps. Flows published from Tableau Prep Builder to Tableau Cloud also lose the SRN field.A</div>
+          </td>
+          <td><span class="badge" style="background:#e8a838">In Review</span></td>
+          <td>Tableau Prep Builder</td>
+          <td class="release">2026.3.1</td>
+          <td class="release">—</td>
+          <td class="num">2</td>
+          <td class="date">2026-12-04</td>
+          <td class="date">2026-12-04</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Desktop"
+          data-status="Solution in Progress"
+          data-release=""
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000FVs8LAAT&title=mark-labels-on-a-dual-axis-chart-overlaps-on-a-view-after-upgrading-to-tableau-desktop-20262" target="_blank" rel="noopener">Mark labels on a Dual Axis chart overlaps on a view after upgrading to Tableau Desktop 2026.2</a>
+            <div class="summary">On a dual-axis standardized bar viz, a duplicated mark label now shows at the center line, and a thin selectable sliver mark sits at the same spot (it also produces a duplicate tooltip). It repros on Tableau Desktop 2026.2.5 and 2026.3.1 and later, and does not repro on 2026.2.4 </div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Desktop</td>
+          <td class="release">—</td>
+          <td class="release">—</td>
+          <td class="num">1</td>
+          <td class="date">2026-11-30</td>
+          <td class="date">2026-12-03</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="In Review"
+          data-release="2026.2"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000DNFmrAAH&title=recipe-to-tableau-output-logic-breaks-the-relationship-between-published-data-sources-in-tableau" target="_blank" rel="noopener">Recipe to Tableau output logic breaks the relationship between published data sources in Tableau</a>
+            <div class="summary">Recipe to Tableau output logic breaks the relationship when republishing data sources in Tableau.This is related newly released Composable data source in Tableau, that lets you relate two or more existing published data sources together in a data model</div>
+          </td>
+          <td><span class="badge" style="background:#e8a838">In Review</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.2</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-11-04</td>
+          <td class="date">2026-11-04</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Server"
+          data-status="Solution in Progress"
+          data-release=""
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000HArinAAD&title=" target="_blank" rel="noopener">In Tableau Server, very large Virtual Connections do not appear in Data Catalog or Lineage</a>
+            <div class="summary">Virtual Connections that contain a few hundred tables may never be indexed by Data Catalog.Under certain conditions, a Virtual Connection with a very large number of tables (for example, about 290 tables) does not appear in Catalog. Querying the metadata API returns no results fo</div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Server</td>
+          <td class="release">—</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-12-16</td>
+          <td class="date">2026-12-17</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="Solution Scheduled"
+          data-release="2026.3"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000DIruPAAT&title=databricks-text-fields-longer-than-255-characters-are-truncated-when-tableau-cloud-refreshes-extracts-and-tableau-prep-flows" target="_blank" rel="noopener">Databricks text fields longer than 255 characters are truncated when Tableau Cloud refreshes extracts and Tableau Prep flows</a>
+            <div class="summary">Text (STRING) fields from Databricks that are longer than 255 characters are cut off to 255 characters when Tableau Cloud refreshes an extract or runs a flow. Values are truncated silently, with no error or warning. The same data shows the full text in Tableau Desktop, and a cust</div>
+          </td>
+          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.3</td>
+          <td class="release">—</td>
+          <td class="num">19</td>
+          <td class="date">2026-11-03</td>
+          <td class="date">2026-12-14</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="Solution in Progress"
+          data-release="2026.2.x"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g7000006ZWZRAA4&title=tableau-cloud-pulse-daily-digest-delivery-times-are-inconsistent" target="_blank" rel="noopener">Tableau Cloud: Pulse Daily Digest Delivery Times Are Inconsistent</a>
+            <div class="summary">Under certain conditions on Tableau Cloud on prod-uk-a, users who have configured a Pulse daily digest for a specific delivery time (for example, 8:00 AM) may find that digests arrive at widely varying times — sometimes hours early or late, and with no consistent pattern across d</div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.2.x</td>
+          <td class="release">—</td>
+          <td class="num">1</td>
+          <td class="date">2026-07-24</td>
+          <td class="date">2026-10-09</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="Solution Scheduled"
+          data-release="Tableau Cloud 2026.3.4, Tableau Server 2026.3"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000HFa9RAAT&title=" target="_blank" rel="noopener">Uncaught TypeError When Using a Set Control Type-in Filter</a>
+            <div class="summary">When entering a value into the search box of a set control on a view published to Tableau Cloud or Tableau Server, the following error dialog is displayed:Unexpected Error – An unexpected error occurred. If you continue to receive this error please contact your Tableau Server Adm</div>
+          </td>
+          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">Tableau Cloud 2026.3.4, Tableau Server 2026.3</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-12-17</td>
+          <td class="date">2026-12-17</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="In Review"
+          data-release="2026.3.4"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000HBlbJAAT&title=" target="_blank" rel="noopener">Tableau Pulse metric with a custom calendar shows "Can't Load the Chart" when the Quarter to Date filter is applied</a>
+            <div class="summary">When a Tableau Pulse metric is built on a data source with a custom calendar, applying the Quarter to Date filter on the metric &#39;Overview&#39; page fails to render the chart and shows error &quot;Can&#39;t Load the Chart. Tableau Pulse couldn&#39;t load the chart.&quot;</div>
+          </td>
+          <td><span class="badge" style="background:#e8a838">In Review</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.3.4</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-12-16</td>
+          <td class="date">2026-12-17</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="Solution in Progress"
+          data-release=""
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000HAhczAAD&title=viewers-on-tableau-cloud-cannot-delete-their-own-custom-views" target="_blank" rel="noopener">Viewers on Tableau Cloud cannot delete their own Custom Views</a>
+            <div class="summary">Users with the Viewer site role on Tableau Cloud cannot delete Custom Views that they own. When a Viewer opens the actions menu for their own Custom View, only &quot;Change Owner&quot; is offered and &quot;Delete&quot; is missing. This differs from the Tableau Server behavior and</div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">—</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-12-16</td>
+          <td class="date">2026-12-16</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="Solution in Progress"
+          data-release="2026.2.0"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g7000006hmM5AAI&title=tableau-cloud-users-may-notice-a-homereset-icon-appearing-on-dashboards-containing-bar-charts-with-date-axes-parameters" target="_blank" rel="noopener">Tableau Cloud Users may notice a home/reset icon appearing on dashboards containing bar charts with date axes parameters.</a>
+            <div class="summary">Under certain conditions, when a dashboard is published from Tableau Desktop to Tableau Cloud and contains bar charts whose date axes are set to match date-range parameter values, users may notice a home/reset icon appearing on each chart tile. Additionally, axis date labels may </div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.2.0</td>
+          <td class="release">—</td>
+          <td class="num">1</td>
+          <td class="date">2026-07-29</td>
+          <td class="date">2026-12-16</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Server"
+          data-status="Solution in Progress"
+          data-release="2025.3.10"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000FxMolAAF&title=tableau-server-intermittent-workbook-loading-failures-when-executing-sql-server-stored-procedures" target="_blank" rel="noopener">Tableau Server – Intermittent Workbook Loading Failures When Executing SQL Server Stored Procedures</a>
+            <div class="summary">We are investigating an intermittent issue where users encounter workbook loading failures when accessing Tableau dashboards connected to Microsoft SQL Server through Stored Procedures using Live connections.The issue occurs when Tableau attempts to access SQL Server temporary ta</div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Server</td>
+          <td class="release">2025.3.10</td>
+          <td class="release">—</td>
+          <td class="num">3</td>
+          <td class="date">2026-12-04</td>
+          <td class="date">2026-12-04</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Server"
+          data-status="In Review"
+          data-release="2025.1.23"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000HBHLVAA5&title=" target="_blank" rel="noopener">When connecting to Tableau Server via the Tableau Server Independent Gateway (TSIG), users receive a 'Connection Reset' error</a>
+            <div class="summary">When connecting to Tableau Server via the Tableau Server Independent Gateway (TSIG), users receive a &#39;Connection Reset&#39; error. This can occur when TSIG is deployed on a host machine outside of the domain where Tableau Server is deployed. The httpd.conf file generated by T</div>
+          </td>
+          <td><span class="badge" style="background:#e8a838">In Review</span></td>
+          <td>Tableau Server</td>
+          <td class="release">2025.1.23</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-12-16</td>
+          <td class="date">2026-12-16</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="In Review"
+          data-release="2026.3.3"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000Gswx3AAB&title=" target="_blank" rel="noopener">Tableau Prep flows intermittently fail with SQLSTATE 25P02, memory pressure, and stalled execution</a>
+            <div class="summary">Scheduled Tableau Prep flow runs on Tableau Cloud fail intermittently with error messages indicating that Hyper has crashed due to excessive memory use.  The errors shown may be similar to &quot;Something went wrong. Error: An error occurred while communicating with data source &</div>
+          </td>
+          <td><span class="badge" style="background:#e8a838">In Review</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.3.3</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-12-14</td>
+          <td class="date">2026-12-16</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="In Review"
+          data-release=""
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000Eml2zAAB&title=unable-to-download-views-from-tableau-cloud-using-the-tableau-mobile-app-chrome-or-safari-web-browser" target="_blank" rel="noopener">Unable to Download Views from Tableau Cloud Using the Tableau Mobile App, Mobile Browsers, or Desktop Safari</a>
+            <div class="summary">When you download a report or view from a Tableau Cloud site using any download option (Image, Data, Crosstab, PDF, or PowerPoint), the download does not complete successfully.The issue occurs when you access Tableau Cloud through the Tableau Mobile App, through mobile web browse</div>
+          </td>
+          <td><span class="badge" style="background:#e8a838">In Review</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">—</td>
+          <td class="release">—</td>
+          <td class="num">29</td>
+          <td class="date">2026-11-20</td>
+          <td class="date">2026-12-16</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Bridge"
+          data-status="Solution Scheduled"
+          data-release="2026.2.X, 2026.3.X"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000G5kCLAAZ&title=tableau-bridge-on-linux-container-memory-usage-grows-over-time-until-the-container-is-restarted" target="_blank" rel="noopener">Tableau Bridge on Linux container: memory usage grows over time until the container is restarted</a>
+            <div class="summary">On Tableau Bridge for Linux running in containers, a child tabprotosrv process is sometimes left running after a data connection closes. These leftover processes use memory, and over time the container&#39;s memory use keeps rising. The memory is released only when the container </div>
+          </td>
+          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
+          <td>Tableau Bridge</td>
+          <td class="release">2026.2.X, 2026.3.X</td>
+          <td class="release">—</td>
+          <td class="num">3</td>
+          <td class="date">2026-12-07</td>
+          <td class="date">2026-12-16</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
           data-status="In Review"
           data-release="2026.2"
         >
@@ -125,24 +467,6 @@
           <td class="num">1</td>
           <td class="date">2026-10-15</td>
           <td class="date">2026-10-15</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Cloud"
-          data-status="In Review"
-          data-release=""
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000HAhczAAD&title=viewers-on-tableau-cloud-cannot-delete-their-own-custom-views" target="_blank" rel="noopener">Viewers on Tableau Cloud cannot delete their own Custom Views</a>
-            <div class="summary">Users with the Viewer site role on Tableau Cloud cannot delete Custom Views that they own. When a Viewer opens the actions menu for their own Custom View, only &quot;Change Owner&quot; is offered and &quot;Delete&quot; is missing. This differs from the Tableau Server behavior and</div>
-          </td>
-          <td><span class="badge" style="background:#e8a838">In Review</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">—</td>
-          <td class="release">—</td>
-          <td class="num">0</td>
-          <td class="date">2026-12-16</td>
-          <td class="date">2026-12-16</td>
         </tr>
 
         <tr
@@ -179,24 +503,6 @@
           <td class="num">0</td>
           <td class="date">2026-07-31</td>
           <td class="date">2026-12-16</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Cloud"
-          data-status="Solution Scheduled"
-          data-release="2026.3"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000DIruPAAT&title=databricks-text-fields-longer-than-255-characters-are-truncated-when-tableau-cloud-refreshes-extracts-and-tableau-prep-flows" target="_blank" rel="noopener">Databricks text fields longer than 255 characters are truncated when Tableau Cloud refreshes extracts and Tableau Prep flows</a>
-            <div class="summary">Text (STRING) fields from Databricks that are longer than 255 characters are cut off to 255 characters when Tableau Cloud refreshes an extract or runs a flow. Values are truncated silently, with no error or warning. The same data shows the full text in Tableau Desktop, and a cust</div>
-          </td>
-          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">2026.3</td>
-          <td class="release">—</td>
-          <td class="num">18</td>
-          <td class="date">2026-11-03</td>
-          <td class="date">2026-12-14</td>
         </tr>
 
         <tr
@@ -362,24 +668,6 @@
         </tr>
 
         <tr
-          data-product="Tableau Cloud"
-          data-status="In Review"
-          data-release=""
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000Eml2zAAB&title=unable-to-download-views-from-tableau-cloud-using-the-tableau-mobile-app-chrome-or-safari-web-browser" target="_blank" rel="noopener">Unable to Download Views from Tableau Cloud Using the Tableau Mobile App, Chrome, or Safari Web Browser</a>
-            <div class="summary">When attempting to download a report or view from a Tableau Cloud site using any of the available download options (Image, Data, Crosstab, PDF, or PowerPoint), the download does not complete successfully.The issue occurs when accessing Tableau Cloud through the Tableau Mobile App</div>
-          </td>
-          <td><span class="badge" style="background:#e8a838">In Review</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">—</td>
-          <td class="release">—</td>
-          <td class="num">29</td>
-          <td class="date">2026-11-20</td>
-          <td class="date">2026-11-20</td>
-        </tr>
-
-        <tr
           data-product="Tableau Server"
           data-status="Solution in Progress"
           data-release="2024.2+"
@@ -434,24 +722,6 @@
         </tr>
 
         <tr
-          data-product="Tableau Server"
-          data-status="Solution in Progress"
-          data-release="2026.2.3, 2026.2.4"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000FvolpAAB&title=massive-increase-in-appzookeeper-and-noninteractive-process-logging-after-upgrade-to-202623-or-newer-20262x-only" target="_blank" rel="noopener">Massive increase in appzookeeper and noninteractive process logging after upgrade to 2026.2.3 or newer (2026.2.x only)</a>
-            <div class="summary">After in-place upgrade to Tableau Server version 2026.2.3 or later (2026.2 only, 2026.3 so far appears not impacted), logging on the order of up to 10s of GB a day occurs in appzookeeper and noninteractive. The message &quot;SSLHandshakeException: (certificate_unknown) No name ma</div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Server</td>
-          <td class="release">2026.2.3, 2026.2.4</td>
-          <td class="release">—</td>
-          <td class="num">4</td>
-          <td class="date">2026-12-04</td>
-          <td class="date">2026-12-15</td>
-        </tr>
-
-        <tr
           data-product="Tableau Cloud"
           data-status="Solution Scheduled"
           data-release="2025.1 and newer"
@@ -467,24 +737,6 @@
           <td class="num">0</td>
           <td class="date">2026-11-04</td>
           <td class="date">2026-12-15</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Cloud"
-          data-status="Solution in Progress"
-          data-release="2026.2.x"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g7000006ZWZRAA4&title=tableau-cloud-pulse-daily-digest-delivery-times-are-inconsistent" target="_blank" rel="noopener">Tableau Cloud: Pulse Daily Digest Delivery Times Are Inconsistent</a>
-            <div class="summary">Under certain conditions on Tableau Cloud on prod-uk-a, users who have configured a Pulse daily digest for a specific delivery time (for example, 8:00 AM) may find that digests arrive at widely varying times — sometimes hours early or late, and with no consistent pattern across d</div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">2026.2.x</td>
-          <td class="release">—</td>
-          <td class="num">1</td>
-          <td class="date">2026-07-24</td>
-          <td class="date">2026-10-09</td>
         </tr>
 
         <tr
@@ -556,24 +808,6 @@
           <td class="release">—</td>
           <td class="num">1</td>
           <td class="date">2026-10-23</td>
-          <td class="date">2026-12-15</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Cloud"
-          data-status="Solution in Progress"
-          data-release="2026.3.x"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000GSgvxAAD&title=an-error-occurred-appears-when-opening-a-dashboard-in-tableau-cloud-configured-with-a-custom-domain" target="_blank" rel="noopener">"An error occurred" appears when opening a dashboard in Tableau Cloud configured with a custom domain.</a>
-            <div class="summary">In Tableau Cloud 2026.3, opening a view via a site&#39;s Custom Domain URL when the live connection is set to &quot;Prompt user&quot; for credentials displays &quot;An error occurred&quot; instead of the data source sign-in prompt.</div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">2026.3.x</td>
-          <td class="release">—</td>
-          <td class="num">0</td>
-          <td class="date">2026-12-10</td>
           <td class="date">2026-12-15</td>
         </tr>
 
@@ -683,24 +917,6 @@
           <td class="num">6</td>
           <td class="date">2026-12-04</td>
           <td class="date">2026-12-10</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Desktop"
-          data-status="Solution in Progress"
-          data-release=""
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000FVs8LAAT&title=mark-labels-on-a-dual-axis-chart-overlaps-on-a-view-after-upgrading-to-tableau-desktop-20262" target="_blank" rel="noopener">Mark labels on a Dual Axis chart overlaps on a view after upgrading to Tableau Desktop 2026.2</a>
-            <div class="summary">On a dual-axis standardized bar viz, a duplicated mark label now shows at the center line, and a thin selectable sliver mark sits at the same spot (it also produces a duplicate tooltip). It repros on Tableau Desktop 2026.2.5 and 2026.3.1 and later, and does not repro on 2026.2.4 </div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Desktop</td>
-          <td class="release">—</td>
-          <td class="release">—</td>
-          <td class="num">0</td>
-          <td class="date">2026-11-30</td>
-          <td class="date">2026-12-03</td>
         </tr>
 
         <tr
@@ -992,24 +1208,6 @@
         </tr>
 
         <tr
-          data-product="Tableau Prep Builder"
-          data-status="In Review"
-          data-release="2026.3.1"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000FuEnfAAF&title=" target="_blank" rel="noopener">Source Row Number (SRN) Field Is Removed from Flows in Tableau Prep Builder 2026.3.1 and Later and Tableau Cloud</a>
-            <div class="summary">In Tableau Prep Builder 2026.3.1 and later, when an Excel file is used as the input, the Source Row Number (SRN) field enabled in an input step is automatically removed from all subsequent steps. Flows published from Tableau Prep Builder to Tableau Cloud also lose the SRN field.A</div>
-          </td>
-          <td><span class="badge" style="background:#e8a838">In Review</span></td>
-          <td>Tableau Prep Builder</td>
-          <td class="release">2026.3.1</td>
-          <td class="release">—</td>
-          <td class="num">2</td>
-          <td class="date">2026-12-04</td>
-          <td class="date">2026-12-04</td>
-        </tr>
-
-        <tr
           data-product="Tableau Cloud"
           data-status="Solution Scheduled"
           data-release=""
@@ -1043,24 +1241,6 @@
           <td class="num">0</td>
           <td class="date">2026-12-11</td>
           <td class="date">2026-12-11</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Server"
-          data-status="Solution in Progress"
-          data-release="2025.3.10"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000FxMolAAF&title=tableau-server-intermittent-workbook-loading-failures-when-executing-sql-server-stored-procedures" target="_blank" rel="noopener">Tableau Server – Intermittent Workbook Loading Failures When Executing SQL Server Stored Procedures</a>
-            <div class="summary">We are investigating an intermittent issue where users encounter workbook loading failures when accessing Tableau dashboards connected to Microsoft SQL Server through Stored Procedures using Live connections.The issue occurs when Tableau attempts to access SQL Server temporary ta</div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Server</td>
-          <td class="release">2025.3.10</td>
-          <td class="release">—</td>
-          <td class="num">2</td>
-          <td class="date">2026-12-04</td>
-          <td class="date">2026-12-04</td>
         </tr>
 
         <tr
@@ -1115,24 +1295,6 @@
           <td class="num">0</td>
           <td class="date">2026-12-10</td>
           <td class="date">2026-12-10</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Bridge"
-          data-status="Solution in Progress"
-          data-release="2026.2.X, 2026.3.X"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000G5kCLAAZ&title=tableau-bridge-on-linux-containers-memory-use-grows-over-time-until-the-container-is-restarted" target="_blank" rel="noopener">Tableau Bridge on Linux container: memory usage grows over time until the container is restarted</a>
-            <div class="summary">On Tableau Bridge for Linux running in containers, a child tabprotosrv process is sometimes left running after a data connection closes. These leftover processes use memory, and over time the container&#39;s memory use keeps rising. The memory is released only when the container </div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Bridge</td>
-          <td class="release">2026.2.X, 2026.3.X</td>
-          <td class="release">—</td>
-          <td class="num">3</td>
-          <td class="date">2026-12-07</td>
-          <td class="date">2026-12-07</td>
         </tr>
 
         <tr
@@ -2775,24 +2937,6 @@
         </tr>
 
         <tr
-          data-product="Tableau Server"
-          data-status="Solution in Progress"
-          data-release="2025.3"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02Ka00000mH1M2IAK&title=certified-data-source-labels-not-reflected-in-explore-page-certified-filter-on-tableau-server-until-search-re-index" target="_blank" rel="noopener">Certified Data Source Labels Not Reflected in Explore Page Certified Filter on Tableau Server Until Search Re-Index</a>
-            <div class="summary">On Tableau Server, data sources that have been marked as Certified in Tableau Catalog may not appear under the Certified filter on the Explore (Search &amp; Browse) page until a manual search re-index is performed.</div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Server</td>
-          <td class="release">2025.3</td>
-          <td class="release">—</td>
-          <td class="num">1</td>
-          <td class="date">2026-06-08</td>
-          <td class="date">2026-11-11</td>
-        </tr>
-
-        <tr
           data-product="Tableau Desktop"
           data-status="Solution in Progress"
           data-release=""
@@ -3506,24 +3650,6 @@
           <td><span class="badge" style="background:#e8a838">In Review</span></td>
           <td>Tableau Next</td>
           <td class="release">—</td>
-          <td class="release">—</td>
-          <td class="num">0</td>
-          <td class="date">2026-11-04</td>
-          <td class="date">2026-11-04</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Cloud"
-          data-status="In Review"
-          data-release="2026.2"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000DNFmrAAH&title=" target="_blank" rel="noopener">Recipe to Tableau output logic breaks the relationship between published data sources in Tableau</a>
-            <div class="summary">Recipe to Tableau output logic breaks the relationship when republishing data sources in Tableau.This is related newly released Composable data source in Tableau, that lets you relate two or more existing published data sources together in a data model</div>
-          </td>
-          <td><span class="badge" style="background:#e8a838">In Review</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">2026.2</td>
           <td class="release">—</td>
           <td class="num">0</td>
           <td class="date">2026-11-04</td>
@@ -4572,24 +4698,6 @@
           <td class="num">1</td>
           <td class="date">2026-07-21</td>
           <td class="date">2026-08-26</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Cloud"
-          data-status="In Review"
-          data-release="2026.2.0"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g7000006hmM5AAI&title=tableau-cloud-users-may-notice-a-homereset-icon-appearing-on-dashboards-containing-bar-charts-with-date-axes-parameters" target="_blank" rel="noopener">Tableau Cloud Users may notice a home/reset icon appearing on dashboards containing bar charts with date axes parameters.</a>
-            <div class="summary">Under certain conditions, when a dashboard is published from Tableau Desktop to Tableau Cloud and contains bar charts whose date axes are set to match date-range parameter values, users may notice a home/reset icon appearing on each chart tile. Additionally, axis date labels may </div>
-          </td>
-          <td><span class="badge" style="background:#e8a838">In Review</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">2026.2.0</td>
-          <td class="release">—</td>
-          <td class="num">1</td>
-          <td class="date">2026-07-29</td>
-          <td class="date">2026-07-30</td>
         </tr>
 
         <tr
@@ -7041,24 +7149,6 @@
         </tr>
 
         <tr
-          data-product="Tableau Cloud"
-          data-status="Solution Scheduled"
-          data-release="2024.2"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a028c00000zhOiGAAU&title=filtering-or-sorting-by-items-on-the-collections-page-in-tableau-cloud-fails-with-a-showing-partial-results-error" target="_blank" rel="noopener">Filtering or Sorting by Items on the Collections Page in Tableau Cloud Fails with a "Showing Partial Results" Error</a>
-            <div class="summary">Filtering or sorting by &quot;Items&quot; on the Collections page in Tableau Cloud fails with a &quot;Showing Partial Results&quot; error.</div>
-          </td>
-          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">2024.2</td>
-          <td class="release">—</td>
-          <td class="num">2</td>
-          <td class="date">2024-09-25</td>
-          <td class="date">2025-06-18</td>
-        </tr>
-
-        <tr
           data-product="Tableau Server"
           data-status="Solution Scheduled"
           data-release=""
@@ -7254,42 +7344,6 @@
           <td class="num">1</td>
           <td class="date">2025-02-21</td>
           <td class="date">2025-02-21</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Server"
-          data-status="Solution Scheduled"
-          data-release="2024.2.0"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a028c00000zKzlyAAC&title=the-number-of-users-in-all-users-group-on-groups-page-is-always-more-than-actual-number-of-users" target="_blank" rel="noopener">The number of users in "All Users" group on "Groups" page is always more than actual number of users</a>
-            <div class="summary">In Tableau Server 2023.3.8, 2024.2.0 and 2024.2.1 at least, after installing or upgrading from older versions, Tableau Server indicates more users count for &quot;All Users&quot; group than actual users.This issue does NOT happen when using core-based license in Tableau Server.</div>
-          </td>
-          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
-          <td>Tableau Server</td>
-          <td class="release">2024.2.0</td>
-          <td class="release">—</td>
-          <td class="num">5</td>
-          <td class="date">2024-08-13</td>
-          <td class="date">2024-10-08</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Desktop"
-          data-status="Solution Scheduled"
-          data-release="2023.3.7+"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a028c00000zjL98AAE&title=column-values-change-to-nullblank-when-datasource-is-changed-from-embedded-to-published" target="_blank" rel="noopener">Column Values Change to Null/Blank When Datasource is Changed from Embedded to Published</a>
-            <div class="summary">Null/blank column values are being introduced when switching a workbook&#39;s datasource from Embedded to Published.This issue affects both Tableau Desktop and Tableau Server.</div>
-          </td>
-          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
-          <td>Tableau Desktop</td>
-          <td class="release">2023.3.7+</td>
-          <td class="release">—</td>
-          <td class="num">1</td>
-          <td class="date">2024-11-25</td>
-          <td class="date">2025-02-28</td>
         </tr>
 
         <tr
