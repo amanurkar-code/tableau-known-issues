@@ -53,7 +53,7 @@
 
 <header>
   <h1>Tableau Known Issues</h1>
-  <p>Source: help.salesforce.com/s/issues &nbsp;|&nbsp; Generated: 2026-12-29 14:46:08</p>
+  <p>Source: help.salesforce.com/s/issues &nbsp;|&nbsp; Generated: 2026-12-30 13:54:20</p>
 </header>
 
 <div class="controls">
@@ -89,7 +89,7 @@
     <input type="text" id="f-search" placeholder="e.g. upgrade, extract, login…">
   </div>
   <div class="stat">
-    Showing <strong id="visible-count">424</strong> of <strong>424</strong> issues
+    Showing <strong id="visible-count">425</strong> of <strong>425</strong> issues
   </div>
 </div>
 
@@ -108,6 +108,204 @@
       </tr>
     </thead>
     <tbody id="issues-body">
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="In Review"
+          data-release=""
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000IAwBdAAL&title=relating-published-data-sources-in-tableau-cloud-web-authoring-on-a-calculated-field-that-uses-a-user-function-causes-views-to-fail-with-error-0x1b885" target="_blank" rel="noopener">Relating published data sources in Tableau Cloud web authoring on a calculated field that uses a user function causes views to fail with error 0x1B885</a>
+            <div class="summary">When you relate two published data sources in web authoring (composable data sources), Tableau correctly blocks plain calculated fields from being used as relationship keys. However, it still allows calculated fields that contain a user function, such as ISMEMBEROF(), USERNAME(),</div>
+          </td>
+          <td><span class="badge" style="background:#e8a838">In Review</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">—</td>
+          <td class="release">—</td>
+          <td class="num">1</td>
+          <td class="date">2026-12-24</td>
+          <td class="date">2026-12-24</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Prep Builder"
+          data-status="Solution Scheduled"
+          data-release="2026.3.1"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000FuEnfAAF&title=source-row-number-srn-field-is-removed-from-flows-in-tableau-prep-builder-202631-and-later-and-tableau-cloud" target="_blank" rel="noopener">Source Row Number (SRN) Field Is Removed from Flows in Tableau Prep Builder 2026.3.1 and Later and Tableau Cloud</a>
+            <div class="summary">In Tableau Prep Builder 2026.3.1 and later, when an Excel file is used as the input, the Source Row Number (SRN) field enabled in an input step is automatically removed from all subsequent steps. Flows published from Tableau Prep Builder to Tableau Cloud also lose the SRN field.A</div>
+          </td>
+          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
+          <td>Tableau Prep Builder</td>
+          <td class="release">2026.3.1</td>
+          <td class="release">—</td>
+          <td class="num">4</td>
+          <td class="date">2026-12-04</td>
+          <td class="date">2026-12-30</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="Solution in Progress"
+          data-release="2026.3.0"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000FuWkXAAV&title=tableau-desktop-prompts-for-credentials-despite-embedded-password" target="_blank" rel="noopener">Tableau Desktop Prompts for Credentials Despite Embedded Password</a>
+            <div class="summary">When you create a workbook in Tableau Cloud or Tableau Server Web Authoring using a Published Data Source (PDS) set to Prompt user, enter database credentials in the web sign-in dialog, and publish the workbook with Embed password for data source selected, the following occurs:Wh</div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.3.0</td>
+          <td class="release">—</td>
+          <td class="num">1</td>
+          <td class="date">2026-12-04</td>
+          <td class="date">2026-12-23</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="Solution in Progress"
+          data-release="2026.3.6"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000IZ7KPAA1&title=subscription-email-images-may-show-another-users-data-when-a-workbook-uses-an-extract-of-a-virtual-connection-with-a-data-policy" target="_blank" rel="noopener">Subscription email images may show another user's data when a workbook uses an extract of a virtual connection with a data policy</a>
+            <div class="summary">Scheduled subscription emails may display cached images containing another recipient’s data when user-based RLS is applied through a virtual connection extract. PDF attachments and freshly rendered views display the correct data; only reused subscription images are affected.</div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.3.6</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-12-30</td>
+          <td class="date">2026-12-30</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Server"
+          data-status="In Review"
+          data-release="2026.2.0"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g7000006A4wXAAS&title=login-events-incorrectly-logged-as-event-164-download-workbook-revision-in-workgroup-db" target="_blank" rel="noopener">Login events incorrectly logged as Event 164 "Download Workbook Revision" in workgroup DB</a>
+            <div class="summary">Tableau Server inserts a historical_events row with historical_event_type_id = 164 during authentication — both via REST API using a Personal Access Token (PAT) and via interactive re-authentication (e.g., after session cookie expiry or connected client removal). When auditors jo</div>
+          </td>
+          <td><span class="badge" style="background:#e8a838">In Review</span></td>
+          <td>Tableau Server</td>
+          <td class="release">2026.2.0</td>
+          <td class="release">—</td>
+          <td class="num">3</td>
+          <td class="date">2026-07-17</td>
+          <td class="date">2026-07-17</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Desktop"
+          data-status="Solution Scheduled"
+          data-release="2026.3.0 , 2026.2.3"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000EnvhpAAB&title=manual-sort-order-not-retained-in-tableau-desktop-with-non-english-us-locale-and-live-excel-published-data-source" target="_blank" rel="noopener">Manual Sort Order Not Retained in Tableau Desktop with Non-English (US) Locale and Live Excel Published Data Source</a>
+            <div class="summary">When connecting to a live published Excel data source on Tableau Cloud via the VizData Service (VDS), a manual sort order defined on the data source is not applied in Tableau Desktop. This occurs when the client machine&#39;s OS regional format is set to a non-English (US) locale</div>
+          </td>
+          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
+          <td>Tableau Desktop</td>
+          <td class="release">2026.3.0 , 2026.2.3</td>
+          <td class="release">—</td>
+          <td class="num">1</td>
+          <td class="date">2026-11-20</td>
+          <td class="date">2026-12-30</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Desktop"
+          data-status="Solution in Progress"
+          data-release="2024.2 and later"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000IM557AAD&title=slow-context-menu-on-invalid-fields-in-tableau-desktop" target="_blank" rel="noopener">Slow Context Menu on Invalid Fields in Tableau Desktop</a>
+            <div class="summary">When connected to a Tableau Cloud published data source in Tableau Desktop, right-clicking an invalid field displaying a red exclamation mark (!) in the Data pane—such as a missing field after replacing a data source or a calculated field with a formula error—results in a 5- to 8</div>
+          </td>
+          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
+          <td>Tableau Desktop</td>
+          <td class="release">2024.2 and later</td>
+          <td class="release">—</td>
+          <td class="num">1</td>
+          <td class="date">2026-12-28</td>
+          <td class="date">2026-12-29</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Desktop"
+          data-status="Solution Scheduled"
+          data-release="2026.3.1 ,2026.3.2"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000FvDCnAAN&title=tableau-desktop-202631-and-later-may-close-shortly-after-launch-when-started-from-a-folder-other-than-its-installation-folder-using-the-command-line" target="_blank" rel="noopener">Tableau Desktop 2026.3.1 and later may close shortly after launch when started from a folder other than its installation folder using the command line</a>
+            <div class="summary">When launching Tableau Desktop from Command Prompt, it may crash on startup when it is launched with a working directory other than its own &quot;bin&quot; folder, such as C:\Windows\System32 . The Welcome window appears briefly and then closes. This commonly affects published-ap</div>
+          </td>
+          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
+          <td>Tableau Desktop</td>
+          <td class="release">2026.3.1 ,2026.3.2</td>
+          <td class="release">—</td>
+          <td class="num">10</td>
+          <td class="date">2026-12-04</td>
+          <td class="date">2026-12-10</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="Solution Scheduled"
+          data-release="2026.2.1"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g7000005ff4LAAQ&title=dashboardsviews-set-to-a-large-custom-fixed-size-do-not-load" target="_blank" rel="noopener">Dashboards/Views Set To A Large Custom Fixed Size Do Not Load</a>
+            <div class="summary">Dashboards with a large Fixed Size fail to load on high-resolution (HiDPI/Retina) displays(such as Mac M1/M2), when the Dashboard width multiplied by the display pixel ratio exceeds 16,383 pixels, which is the maximum supported WebP image rendering limit.</div>
+          </td>
+          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.2.1</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-06-29</td>
+          <td class="date">2026-12-29</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Cloud"
+          data-status="Solution Scheduled"
+          data-release="2026.3"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000GEYOnAAP&title=tableau-cloud-collections-page-appears-empty-or-fails-to-load-in-a-regular-chrome-browser-profile" target="_blank" rel="noopener">Tableau Cloud Collections page appears empty or fails to load in a regular Chrome browser profile</a>
+            <div class="summary">Under certain conditions, the Collections page in Tableau Cloud may fail to load content in a regular browser profile. Users may see an empty Collections page, and creating a new Collection may also fail. The same page loads normally in a private (incognito) window, and other are</div>
+          </td>
+          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
+          <td>Tableau Cloud</td>
+          <td class="release">2026.3</td>
+          <td class="release">—</td>
+          <td class="num">2</td>
+          <td class="date">2026-12-08</td>
+          <td class="date">2026-12-29</td>
+        </tr>
+
+        <tr
+          data-product="Tableau Server"
+          data-status="Solution Scheduled"
+          data-release="2026.2.0"
+        >
+          <td class="title-cell">
+            <a href="https://help.salesforce.com/s/issue?id=a02g700000E39l3AAB&title=create-site-and-update-site-rest-api-endpoints-ignore-the-catalogingenabled-parameter-and-default-to-true" target="_blank" rel="noopener">Create Site and Update Site REST API Endpoints Ignores the catalogingEnabled Parameter and always returns TRUE</a>
+            <div class="summary">When using the Create Site or Update Site REST API endpoints, the catalogingEnabled parameter is not honored. Regardless of the value specified in the request (true or false), the parameter defaults to TRUE.As a result, administrators cannot use these REST API endpoints to explic</div>
+          </td>
+          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
+          <td>Tableau Server</td>
+          <td class="release">2026.2.0</td>
+          <td class="release">—</td>
+          <td class="num">0</td>
+          <td class="date">2026-11-12</td>
+          <td class="date">2026-12-29</td>
+        </tr>
 
         <tr
           data-product="Tableau Cloud"
@@ -161,60 +359,6 @@
           <td class="num">0</td>
           <td class="date">2026-12-29</td>
           <td class="date">2026-12-29</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Desktop"
-          data-status="In Review"
-          data-release="2024.2 and later"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000IM557AAD&title=" target="_blank" rel="noopener">Slow Context Menu on Invalid Fields in Tableau Desktop</a>
-            <div class="summary">When connected to a Tableau Cloud published data source in Tableau Desktop, right-clicking an invalid field displaying a red exclamation mark (!) in the Data pane—such as a missing field after replacing a data source or a calculated field with a formula error—results in a 5- to 8</div>
-          </td>
-          <td><span class="badge" style="background:#e8a838">In Review</span></td>
-          <td>Tableau Desktop</td>
-          <td class="release">2024.2 and later</td>
-          <td class="release">—</td>
-          <td class="num">1</td>
-          <td class="date">2026-12-28</td>
-          <td class="date">2026-12-29</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Desktop"
-          data-status="Solution in Progress"
-          data-release="2026.3.0 , 2026.2.3"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000EnvhpAAB&title=manual-sort-order-not-retained-in-tableau-desktop-with-non-english-us-locale-and-live-excel-published-data-source" target="_blank" rel="noopener">Manual Sort Order Not Retained in Tableau Desktop with Non-English (US) Locale and Live Excel Published Data Source</a>
-            <div class="summary">When connecting to a live published Excel data source on Tableau Cloud via the VizData Service (VDS), a manual sort order defined on the data source is not applied in Tableau Desktop. This occurs when the client machine&#39;s OS regional format is set to a non-English (US) locale</div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Desktop</td>
-          <td class="release">2026.3.0 , 2026.2.3</td>
-          <td class="release">—</td>
-          <td class="num">1</td>
-          <td class="date">2026-11-20</td>
-          <td class="date">2026-12-02</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Cloud"
-          data-status="Solution in Progress"
-          data-release="2026.3"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000GEYOnAAP&title=tableau-cloud-collections-page-appears-empty-or-fails-to-load-in-a-regular-chrome-browser-profile" target="_blank" rel="noopener">Tableau Cloud Collections page appears empty or fails to load in a regular Chrome browser profile</a>
-            <div class="summary">Under certain conditions, the Collections page in Tableau Cloud may fail to load content in a regular browser profile. Users may see an empty Collections page, and creating a new Collection may also fail. The same page loads normally in a private (incognito) window, and other are</div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">2026.3</td>
-          <td class="release">—</td>
-          <td class="num">2</td>
-          <td class="date">2026-12-08</td>
-          <td class="date">2026-12-08</td>
         </tr>
 
         <tr
@@ -290,24 +434,6 @@
         </tr>
 
         <tr
-          data-product="Tableau Cloud"
-          data-status="Solution in Progress"
-          data-release="2026.2.1"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g7000005ff4LAAQ&title=dashboardsviews-set-to-a-large-custom-fixed-size-do-not-load" target="_blank" rel="noopener">Dashboards/Views Set To A Large Custom Fixed Size Do Not Load</a>
-            <div class="summary">Dashboards with a large Fixed Size fail to load on high-resolution (HiDPI/Retina) displays(such as Mac M1/M2), when the Dashboard width multiplied by the display pixel ratio exceeds 16,383 pixels, which is the maximum supported WebP image rendering limit.</div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">2026.2.1</td>
-          <td class="release">—</td>
-          <td class="num">0</td>
-          <td class="date">2026-06-29</td>
-          <td class="date">2026-12-18</td>
-        </tr>
-
-        <tr
           data-product="Tableau Prep Builder"
           data-status="Solution in Progress"
           data-release="2025.3.11"
@@ -359,24 +485,6 @@
           <td class="num">5</td>
           <td class="date">2026-06-29</td>
           <td class="date">2026-12-23</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Cloud"
-          data-status="In Review"
-          data-release=""
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000IAwBdAAL&title=relating-published-data-sources-in-tableau-cloud-web-authoring-on-a-calculated-field-that-uses-a-user-function-causes-views-to-fail-with-error-0x1b885" target="_blank" rel="noopener">Relating published data sources in Tableau Cloud web authoring on a calculated field that uses a user function causes views to fail with error 0x1B885</a>
-            <div class="summary">When you relate two published data sources in web authoring (composable data sources), Tableau correctly blocks plain calculated fields from being used as relationship keys. However, it still allows calculated fields that contain a user function, such as ISMEMBEROF(), USERNAME(),</div>
-          </td>
-          <td><span class="badge" style="background:#e8a838">In Review</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">—</td>
-          <td class="release">—</td>
-          <td class="num">0</td>
-          <td class="date">2026-12-24</td>
-          <td class="date">2026-12-24</td>
         </tr>
 
         <tr
@@ -538,24 +646,6 @@
           <td class="release">—</td>
           <td class="num">0</td>
           <td class="date">2026-12-23</td>
-          <td class="date">2026-12-23</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Cloud"
-          data-status="Solution in Progress"
-          data-release="2026.3.0"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000FuWkXAAV&title=tableau-desktop-prompts-for-credentials-despite-embedded-password" target="_blank" rel="noopener">Tableau Desktop Prompts for Credentials Despite Embedded Password</a>
-            <div class="summary">When you create a workbook in Tableau Cloud or Tableau Server Web Authoring using a Published Data Source (PDS) set to Prompt user, enter database credentials in the web sign-in dialog, and publish the workbook with Embed password for data source selected, the following occurs:Wh</div>
-          </td>
-          <td><span class="badge" style="background:#1589ee">Solution in Progress</span></td>
-          <td>Tableau Cloud</td>
-          <td class="release">2026.3.0</td>
-          <td class="release">—</td>
-          <td class="num">1</td>
-          <td class="date">2026-12-04</td>
           <td class="date">2026-12-23</td>
         </tr>
 
@@ -848,24 +938,6 @@
         </tr>
 
         <tr
-          data-product="Tableau Prep Builder"
-          data-status="In Review"
-          data-release="2026.3.1"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000FuEnfAAF&title=" target="_blank" rel="noopener">Source Row Number (SRN) Field Is Removed from Flows in Tableau Prep Builder 2026.3.1 and Later and Tableau Cloud</a>
-            <div class="summary">In Tableau Prep Builder 2026.3.1 and later, when an Excel file is used as the input, the Source Row Number (SRN) field enabled in an input step is automatically removed from all subsequent steps. Flows published from Tableau Prep Builder to Tableau Cloud also lose the SRN field.A</div>
-          </td>
-          <td><span class="badge" style="background:#e8a838">In Review</span></td>
-          <td>Tableau Prep Builder</td>
-          <td class="release">2026.3.1</td>
-          <td class="release">—</td>
-          <td class="num">4</td>
-          <td class="date">2026-12-04</td>
-          <td class="date">2026-12-04</td>
-        </tr>
-
-        <tr
           data-product="Tableau Next"
           data-status="Solution Scheduled"
           data-release="Spring '27"
@@ -935,24 +1007,6 @@
           <td class="num">0</td>
           <td class="date">2026-12-17</td>
           <td class="date">2026-12-21</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Desktop"
-          data-status="Solution Scheduled"
-          data-release="2026.3.1 ,2026.3.2"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000FvDCnAAN&title=tableau-desktop-202631-and-later-may-close-shortly-after-launch-when-started-from-a-folder-other-than-its-installation-folder-using-the-command-line" target="_blank" rel="noopener">Tableau Desktop 2026.3.1 and later may close shortly after launch when started from a folder other than its installation folder using the command line</a>
-            <div class="summary">When launching Tableau Desktop from Command Prompt, it may crash on startup when it is launched with a working directory other than its own &quot;bin&quot; folder, such as C:\Windows\System32 . The Welcome window appears briefly and then closes. This commonly affects published-ap</div>
-          </td>
-          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
-          <td>Tableau Desktop</td>
-          <td class="release">2026.3.1 ,2026.3.2</td>
-          <td class="release">—</td>
-          <td class="num">8</td>
-          <td class="date">2026-12-04</td>
-          <td class="date">2026-12-10</td>
         </tr>
 
         <tr
@@ -2608,24 +2662,6 @@
           <td class="release">—</td>
           <td class="num">0</td>
           <td class="date">2026-05-06</td>
-          <td class="date">2026-12-02</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Server"
-          data-status="Solution Scheduled"
-          data-release="2026.2.0"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g700000E39l3AAB&title=create-site-and-update-site-rest-api-endpoints-ignore-the-catalogingenabled-parameter-and-default-to-true" target="_blank" rel="noopener">Create Site and Update Site REST API Endpoints Ignore the catalogingEnabled Parameter and Default to TRUE</a>
-            <div class="summary">When using the Create Site or Update Site REST API endpoints, the catalogingEnabled parameter is not honored. Regardless of the value specified in the request (true or false), the parameter defaults to TRUE.As a result, administrators cannot use these REST API endpoints to explic</div>
-          </td>
-          <td><span class="badge" style="background:#2e844a">Solution Scheduled</span></td>
-          <td>Tableau Server</td>
-          <td class="release">2026.2.0</td>
-          <td class="release">—</td>
-          <td class="num">0</td>
-          <td class="date">2026-11-12</td>
           <td class="date">2026-12-02</td>
         </tr>
 
@@ -4302,24 +4338,6 @@
           <td class="num">3</td>
           <td class="date">2026-06-25</td>
           <td class="date">2026-10-05</td>
-        </tr>
-
-        <tr
-          data-product="Tableau Server"
-          data-status="In Review"
-          data-release="2026.2.0"
-        >
-          <td class="title-cell">
-            <a href="https://help.salesforce.com/s/issue?id=a02g7000006A4wXAAS&title=login-events-incorrectly-logged-as-event-164-download-workbook-revision-in-workgroup-db" target="_blank" rel="noopener">Login events incorrectly logged as Event 164 "Download Workbook Revision" in workgroup DB</a>
-            <div class="summary">Tableau Server inserts a historical_events row with historical_event_type_id = 164 during authentication — both via REST API using a Personal Access Token (PAT) and via interactive re-authentication (e.g., after session cookie expiry or connected client removal). When auditors jo</div>
-          </td>
-          <td><span class="badge" style="background:#e8a838">In Review</span></td>
-          <td>Tableau Server</td>
-          <td class="release">2026.2.0</td>
-          <td class="release">—</td>
-          <td class="num">2</td>
-          <td class="date">2026-07-17</td>
-          <td class="date">2026-07-17</td>
         </tr>
 
         <tr
